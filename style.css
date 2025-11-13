@@ -1,0 +1,208 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+.container {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  padding: 40px;
+  border-radius: 25px;
+  width: 450px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6), 0 0 40px rgba(0, 255, 255, 0.1);
+  text-align: center;
+  border: 1px solid rgba(0, 255, 255, 0.2);
+}
+
+h1 {
+  color: #00ffff;
+  margin-bottom: 25px;
+  font-size: 32px;
+  text-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+  letter-spacing: 1px;
+}
+
+h2 {
+  color: #00ffff;
+  font-size: 24px;
+  margin: 15px 0;
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 12px;
+  border: 2px solid #00ffff;
+  font-size: 15px;
+  background: rgba(31, 50, 71, 0.8);
+  color: #fff;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+input::placeholder {
+  color: #00cccc;
+  opacity: 0.7;
+}
+
+input:focus {
+  border-color: #ff00ff;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+  background: rgba(31, 50, 71, 1);
+}
+
+button {
+  background: linear-gradient(135deg, #00ffff, #00cccc);
+  color: #1a1a2e;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 25px;
+  margin: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 255, 255, 0.3);
+  font-size: 15px;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #00ffff, #ff00ff);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 255, 255, 0.6);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+#addTaskBtn {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+#addTaskBtn:hover {
+  background: linear-gradient(135deg, #764ba2, #f093fb);
+}
+
+.btn-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.logout {
+  background: linear-gradient(135deg, #ff6b6b, #ff4757);
+  color: white;
+}
+
+.logout:hover {
+  background: linear-gradient(135deg, #ff4757, #ff5f7e);
+  box-shadow: 0 8px 25px rgba(255, 107, 107, 0.5);
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid rgba(0, 255, 255, 0.2);
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 15px 0;
+}
+
+.filters button {
+  background: linear-gradient(135deg, rgba(0, 255, 255, 0.2), rgba(0, 200, 255, 0.2));
+  color: #00ffff;
+  border: 2px solid #00ffff;
+  padding: 10px 20px;
+  font-weight: 600;
+}
+
+.filters button:hover {
+  background: linear-gradient(135deg, rgba(0, 255, 255, 0.4), rgba(0, 200, 255, 0.4));
+}
+
+.filters .active {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border-color: #667eea;
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+}
+
+#taskList {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
+  text-align: left;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+#taskList::-webkit-scrollbar {
+  width: 8px;
+}
+
+#taskList::-webkit-scrollbar-track {
+  background: rgba(0, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+#taskList::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #00ffff, #667eea);
+  border-radius: 10px;
+}
+
+#taskList li {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.2), rgba(240, 147, 251, 0.2));
+  margin: 8px 0;
+  padding: 14px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid rgba(0, 255, 255, 0.3);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+#taskList li:hover {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.4), rgba(240, 147, 251, 0.3));
+  border-color: #00ffff;
+  box-shadow: 0 4px 15px rgba(0, 255, 255, 0.2);
+  transform: translateX(5px);
+}
+
+#taskList li.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+  background: linear-gradient(135deg, rgba(76, 175, 80, 0.15), rgba(76, 175, 80, 0.1));
+  border-color: rgba(76, 175, 80, 0.4);
+}
+
+#taskList li button {
+  padding: 6px 12px;
+  margin: 0 5px;
+  font-size: 14px;
+  border-radius: 6px;
+}
+
+#searchInput {
+  margin-bottom: 15px !important;
+}

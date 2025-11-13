@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>📝 To-Do List</h1>
+
+      <!-- LOGIN/REGISTER -->
+      <div id="auth">
+        <input type="text" id="username" placeholder="Username" />
+        <input type="password" id="password" placeholder="Password" />
+        <div class="btn-row">
+          <button id="registerBtn">Register</button>
+          <button id="loginBtn">Login</button>
+        </div>
+      </div>
+
+      <!-- TODO SECTION -->
+      <div id="todoSection" style="display: none">
+        <div class="top-bar">
+          <h2>Your Tasks</h2>
+          <button id="logoutBtn" class="logout">Logout</button>
+        </div>
+
+        <div style="display:flex;gap:8px;align-items:center;justify-content:center;">
+          <input type="text" id="taskInput" placeholder="Enter new task..." style="flex:1;" />
+          <input type="date" id="deadlineInput" title="Optional deadline" />
+        </div>
+        <button id="addTaskBtn">Add Task</button>
+
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="🔍 Search your tasks..."
+        />
+
+        <div class="filters">
+          <button data-filter="all" class="active">All</button>
+          <button data-filter="completed">Completed</button>
+          <button data-filter="pending">Pending</button>
+        </div>
+
+        <ul id="taskList"></ul>
+      </div>
+    </div>
+
+    <script src="emoji.js"></script>
+    <script src="ai-suggestions.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
